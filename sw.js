@@ -69,7 +69,7 @@ self.addEventListener("fetch", (event) => {
               if (resp && resp.ok) cache.put(req, resp.clone());
               return resp;
             })
-            .catch(() => cached);
+            .catch(() => cached || new Response("", { status: 200, headers: { "Content-Type": "text/css; charset=utf-8" } }));
           return cached || netPromise;
         })
       );
