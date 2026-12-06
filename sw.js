@@ -1,6 +1,6 @@
 /* KOREC Offshore Wind Intelligence PWA Service Worker */
 const CACHE_PREFIX = "korec-pwa-";
-const CACHE_NAME = `${CACHE_PREFIX}v2-3483fc47f8`;
+const CACHE_NAME = `${CACHE_PREFIX}v2-d663f4b9fe`;
 const PRECACHE_URLS = [
   "./index_v2.html",
   "./manifest.webmanifest",
